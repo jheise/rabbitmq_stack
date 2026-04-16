@@ -1,0 +1,12 @@
+services:
+  rabbitmq:
+    image: rabbitmq:4.2.0-beta.2-management
+    restart: always
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+    ports:
+      - 5672:5672
+      - 15672:15672
