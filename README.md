@@ -1,4 +1,4 @@
-# Graylog
+# RabbitMQ
 -------------------------------------------------------------------------------
 
-COMPOSE FILE TO DEPLOY Graylog
+COMPOSE FILE TO DEPLOY RabbitMQ
